@@ -1,0 +1,8 @@
+layer 1 N 40 starts 39 rows 780 tail floor/100 81
+layer 2 N 69 starts 67 rows 2278 tail floor/100 78
+layer 3 N 104 starts 101 rows 5151 tail floor/100 74
+layer 4 N 145 starts 141 rows 10011 tail floor/100 71
+layer 5 N 192 starts 187 rows 17578 tail floor/100 68
+layer 6 N 245 starts 239 rows 28680 tail floor/100 65
+layer 7 N 304 starts 297 rows 44253 tail floor/100 63
+layer 8 N 369 starts 361 rows 65341 tail floor/100 60

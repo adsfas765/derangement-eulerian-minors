@@ -1,0 +1,5 @@
+coordinate implications passed
+peak and root separation passed
+Poisson and shifted Lambert bounds passed
+variable cutoff passed for p >= 10 and lambda >= 4 b_*
+independent derangement evaluations passed: 65

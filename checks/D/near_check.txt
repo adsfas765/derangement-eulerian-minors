@@ -1,0 +1,7 @@
+angle intervals = 600; beta and elementary constants PASS
+X < -1.2                         <= 517/1000000
+-1.2 <= X <= 1.1 (115 intervals) <= 13007/500000
+radial tails                     <= 15751/1000000
+middle (108 regions)             <= 93543/500000
+large disks                      <= 18177/1000000
+p >= 10, total <= 49509/200000 < 1/4; PASS

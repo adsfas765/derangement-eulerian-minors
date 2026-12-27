@@ -1,0 +1,9 @@
+Phase-free coincidence not excluded at -1/3 n 3
+v -1/3 verified 31 max grid width in millionths (up) 17 phase-free formula excluded 30
+v -1/2 verified 31 max grid width in millionths (up) 15 phase-free formula excluded 31
+v -1 verified 31 max grid width in millionths (up) 14 phase-free formula excluded 31
+v -2 verified 31 max grid width in millionths (up) 60 phase-free formula excluded 31
+v -3 verified 31 max grid width in millionths (up) 148 phase-free formula excluded 31
+n=2..32, ell=0..95 plus conjugates and both infinite tails
+total and phase-free exclusions (155, 154)
+PASS

@@ -1,0 +1,4 @@
+alternating prefix substitutions [[1, 2, 0, 2], [1, 3, 0, 6], [1, 4, 1, 24], [1, 5, 11, 115]] det -53
+interleaving [[1, 1, 0, 0, 0, 0], [1, 5, 1, 1, 0, 0], [1, 7, 7, 18, 1, 1], [1, 9, 21, 98, 21, 47], [1, 11, 51, 330, 161, 609], [1, 13, 113, 922, 813, 4379], [1, 15, 239, 2338, 3361, 23309]]
+total nonempty minors in the displayed block 1715 negative cases [((1, 2, 3, 4, 5, 6), (0, 1, 2, 3, 4, 5), -5447680)]
+PASS auxiliary matrices only

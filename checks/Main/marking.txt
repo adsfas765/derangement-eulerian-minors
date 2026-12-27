@@ -1,0 +1,4 @@
+n=0..5, j=0..4, h=1..4, all subsets of marked positions
+minors, monomials, marked cases, nonzero, retained monomials, coefficient sum [455, 1489, 9295, 4362, 30390, 292614]
+sha256 6f5733b164e38da881f0451ea6e396a3054bf1718167837310ed246f00ac5ad0
+Direct deletion, exact polynomial positivity, and degree support PASS

@@ -1,0 +1,8 @@
+boundary lemma: gain/R > 7833/11000 loss/R < 16676357/23760000 difference/R > 242923/23760000 > 1/100
+density counterexample: 2/e < 1; R=1,n=7: x/6 < 5/18 < 1 < log(pi)
+108-region coarse certificate: 233859012901/1250000000000 excess 1512901/1250000000000 five-term sum 309432762901/1250000000000
+rounded repair slack vs 1/4: 2453/1000000
+seam i= 0 old true-minus-used numerator enclosed x1e15: 0 0
+seam i= 1 old true-minus-used numerator enclosed x1e15: 123158844 123158845
+seam i= 2 old true-minus-used numerator enclosed x1e15: 221211244 221211245
+ALL EXACT SCALAR CHECKS PASSED

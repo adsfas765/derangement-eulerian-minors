@@ -1,0 +1,5 @@
+n_1=1, J=(0,), deleting position 1 gives determinant 1
+first positive-length segment deleted: 1785 of which nonzero: 48
+already empty first segment: 3825
+some segment a>=2 deleted, all zero: 4580
+PASS first row expansion and repeated-row checks (counts can overlap)

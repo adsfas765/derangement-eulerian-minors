@@ -1,0 +1,19 @@
+submitted file sha256 9de091cd463b417c3c15e8829ef2665859048f9371eb0ea4e9074384b2d998fb
+Horner-translated rows agree with onto inversion: 369
+layer 1 N 40 starts 39 rows 780 tail floor/100 81
+  unrounded 1 rows 780 min(t,m) (1, 2) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 903706371
+layer 2 N 69 starts 67 rows 2278 tail floor/100 78
+  unrounded 2 rows 2278 min(t,m) (2, 23) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 12450153597
+layer 3 N 104 starts 101 rows 5151 tail floor/100 74
+  unrounded 3 rows 5151 min(t,m) (3, 30) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 426572208192
+layer 4 N 145 starts 141 rows 10011 tail floor/100 71
+  unrounded 4 rows 10011 min(t,m) (4, 9) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 25018525865926
+layer 5 N 192 starts 187 rows 17578 tail floor/100 68
+  unrounded 5 rows 17578 min(t,m) (5, 20) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 2353591621031144
+layer 6 N 245 starts 239 rows 28680 tail floor/100 65
+  unrounded 6 rows 28680 min(t,m) (6, 41) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 340074388507717378
+layer 7 N 304 starts 297 rows 44253 tail floor/100 63
+  unrounded 7 rows 44253 min(t,m) (7, 16) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 65142622141389972916
+layer 8 N 369 starts 361 rows 65341 tail floor/100 60
+  unrounded 8 rows 65341 min(t,m) (8, 9) min times 10^8 floored 99999999 minimum 3x_t(K/p)^(p+K) times 10^8 floored 16821133762882668103957
+PASS unrounded exact lower bound > .99999999 (1432, 174072)

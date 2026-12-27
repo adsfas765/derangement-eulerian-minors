@@ -1,0 +1,5 @@
+alternants at distinct integer nodes 1066
+polynomial mixed differences, incl. Stirling specialization 16891
+nonzero 9010 zero 7881
+W(1,2;x), W(2,2;x): (3, 2, 1) (7, 20, 36, 8, 1)
+PASS

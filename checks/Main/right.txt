@@ -1,0 +1,1 @@
+E1 upper millionths, rounded up [finite, middle, end, total]: [83909, 77162, 11771, 172841]

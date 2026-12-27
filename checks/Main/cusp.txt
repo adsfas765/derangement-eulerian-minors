@@ -1,0 +1,1 @@
+Verified [-16,32], (leaves, max depth) = (244, 11)
